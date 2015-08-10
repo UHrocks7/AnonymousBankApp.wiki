@@ -42,3 +42,12 @@ Now you have imported the java files of our project. Just change the sql fields 
 SQL set up done.
 
 Using Eclipse, you can run the program.
+
+**Part Four: Running the Program**
+
+1. Click the run button
+2. The program interface will appear. If you are a new user, click register. If you are a returning customer, login with your credentials.
+3. For new users, you must provide your desired name, username, password, email, and date of birth. 
+4. Your password must contain at least one digit and letter and must be at least 8 characters long. 
+5. After your account has been created, you may login to view your checking and savings balance.
+6. When you are finished viewing your account, click the exit button or the stop button in Eclipse.
