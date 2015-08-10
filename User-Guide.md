@@ -24,10 +24,20 @@ At this point, we need to import the program files into Eclipse so that it can b
 
 1. Open up Eclipse.
 1. On the top left of the window, click File > Import.
-1. In the import window, click "Repositories from GitHub".
-1. In the search field, type in "AnonymousBankApp" and click "Search".
-1. Click on "UHrocks7/AnonymousBankApp (Java)" and then on "Finish".
+1. In the import window, click the Git folder, then Project from Git, then Next.
+1. After that, Click Clone URL and press Next.
+1. Copy this : https://github.com/UHrocks7/AnonymousBankApp.git and paste it on the URl field.
+1. Enter your github account and click Next.
+1. Once transfer is finish click Finish.
 
-**Part Three: Running the program.**
+Now you have imported the java files of our project. Just change the sql fields to your own sql account info.
+
+**Part Three: Setting up the SQL**
+1. name the query teamanon.
+1. In that query, create a two tables. name the two tables user and bank_statement.
+1. On the user table, add 5 columns and name them iduser, name, password, email, birthdate, status respectively.
+1. On the bank_statement table, add 3 columns and name them  userid, checking, savings respectively.
+
+SQL set up done.
 
 Using Eclipse, you can run the program.
