@@ -22,8 +22,6 @@ Eclipse (Mars Version) can be downloaded [here](https://www.eclipse.org/download
 
 At this point, we need to import the program files into Eclipse so that it can be used.
 
-_Step 1_: Open up Eclipse.
-
-_Step 2_: On the top left of the window, click File > Import.
-
-_Step 3_: In the import window, click "Repositories from GitHub".
+1. Open up Eclipse.
+1. On the top left of the window, click File > Import.
+1. In the import window, click "Repositories from GitHub".
