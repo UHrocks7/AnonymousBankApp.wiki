@@ -34,11 +34,10 @@ Now you have imported the java files of our project. Just change the sql fields 
 
 **Part Three: Setting up the SQL**
 
-
--Name the query teamanon.
--In that query, create a two tables. name the two tables user and bank_statement.
--On the user table, add 5 columns and name them iduser, name, password, email, birthdate, status respectively.
--On the bank_statement table, add 3 columns and name them  userid, checking, savings respectively.
+- Name the query teamanon.
+- In that query, create a two tables. name the two tables user and bank_statement.
+- On the user table, add 5 columns and name them iduser, name, password, email, birthdate, status respectively.
+- On the bank_statement table, add 3 columns and name them  userid, checking, savings respectively.
 
 SQL set up done.
 
