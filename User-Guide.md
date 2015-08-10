@@ -7,8 +7,21 @@ Before using our program, you need the following software:
 - MySQL Server
 - MySQL Workbench
 - MySQL Connector/J
-- Java Runtime Environment/Development Kit (Version 8, Update 51)
-
-Optional
+- Java Development Kit (Version 8, Update 51)
 - Eclipse (Luna or Mars Versions)
-- IntelliJ IDEA (Community or Ultimate Editions)
+
+To get the MySQL software, you may download the installer for these products here:
+[http://dev.mysql.com/downloads/installer/](http://dev.mysql.com/downloads/installer/)
+Please download the bigger file to ensure that you can install the necessary software MySQL.
+
+You can download the Java Development Kit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Please be sure to accept the license agreement and download the one that is compatible for your operating system.
+
+Eclipse (Mars Version) can be downloaded [here](https://www.eclipse.org/downloads/). Please be sure to download the version that is compatible for your operating system.
+
+**Part Two: Importing the necessary files for the program.**
+
+At this point, we need to import the program files into Eclipse so that it can be used.
+
+_Step 1_: Open up Eclipse.
+_Step 2_: On the top left of the window, click File > Import.
+_Step 3_: In the import window, click "Repositories from GitHub".
