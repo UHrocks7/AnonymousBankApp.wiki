@@ -25,5 +25,5 @@ At this point, we need to import the program files into Eclipse so that it can b
 1. Open up Eclipse.
 1. On the top left of the window, click File > Import.
 1. In the import window, click "Repositories from GitHub".
-1. In the search field, look for "AnonymousBankApp".
+1. In the search field, type in "AnonymousBankApp" and click "Search".
 1. Click on "UHrocks7/AnonymousBankApp (Java)" and then on "Finish"
