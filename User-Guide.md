@@ -33,10 +33,12 @@ At this point, we need to import the program files into Eclipse so that it can b
 Now you have imported the java files of our project. Just change the sql fields to your own sql account info.
 
 **Part Three: Setting up the SQL**
-1. name the query teamanon.
-1. In that query, create a two tables. name the two tables user and bank_statement.
-1. On the user table, add 5 columns and name them iduser, name, password, email, birthdate, status respectively.
-1. On the bank_statement table, add 3 columns and name them  userid, checking, savings respectively.
+
+
+-Name the query teamanon.
+-In that query, create a two tables. name the two tables user and bank_statement.
+-On the user table, add 5 columns and name them iduser, name, password, email, birthdate, status respectively.
+-On the bank_statement table, add 3 columns and name them  userid, checking, savings respectively.
 
 SQL set up done.
 
