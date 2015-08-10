@@ -12,7 +12,7 @@ Before using our program, you need the following software:
 
 To get the MySQL software, you may download the installer for these products here:
 [http://dev.mysql.com/downloads/installer/](http://dev.mysql.com/downloads/installer/)
-Please download the bigger file to ensure that you can install the necessary software MySQL.
+Please download the bigger file to ensure that you can install the necessary software MySQL. Please refer to this link for installing the MySQL Community Server: [https://dev.mysql.com/doc/refman/5.0/en/installing-cs-overview.html](https://dev.mysql.com/doc/refman/5.0/en/installing-cs-overview.html)
 
 You can download the Java Development Kit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Please be sure to accept the license agreement and download the one that is compatible for your operating system.
 
